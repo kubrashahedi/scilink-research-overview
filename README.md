@@ -2,6 +2,9 @@
 
 **MEM-C Seed AI Fellowship | University of Washington & Pacific Northwest National Laboratory (PNNL)**
 
+> [!NOTE]
+> **Active research, developed in a private repository.** This work is under development and validation for publication, so the code lives in a private repository within the UW-MEM-C organization and does not appear in my public GitHub activity. Code, methodology and results will be released upon publication.
+
 ## Project Overview
 
 This ongoing research extends [SciLink](https://github.com/ziatdinovmax/SciLink), an open-source LLM-powered scientific agent framework, to support computationally efficient and reliable materials discovery.
@@ -19,10 +22,6 @@ High-accuracy materials simulations are expensive, while low-cost methods are le
 ## Technologies
 
 Python, machine learning, statistical modeling, LLM-based agents, scientific computing
-
-## Research Status
-
-Active research under development and validation for publication. Development takes place in a private repository within the UW-MEM-C organization. Code, methodology, and results will be released upon publication.
 
 ## Related Framework
 
