@@ -28,6 +28,11 @@ Active research under development and validation for publication. Development ta
 
 [SciLink: open-source scientific AI framework](https://github.com/ziatdinovmax/SciLink)
 
+## Mentorship
+
+Mentored by Sarah Allec and Maxim Ziatdinov at Pacific Northwest National Laboratory (PNNL).
+Ph.D. advisor: Professor Scott Dunham, University of Washington.
+
 ## Contact
 
 Khadijatul Kubra, Ph.D. student, University of Washington
