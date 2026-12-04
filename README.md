@@ -31,6 +31,7 @@ Active research under development and validation for publication. Development ta
 ## Mentorship
 
 Mentored by Sarah Allec and Maxim Ziatdinov at Pacific Northwest National Laboratory (PNNL).
+
 Ph.D. advisor: Professor Scott Dunham, University of Washington.
 
 ## Contact
